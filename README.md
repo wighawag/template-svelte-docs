@@ -21,6 +21,7 @@ pnpm install
 pnpm web:dev        # dev server, with hot reload and search
 pnpm build          # static site in web/build/, search index included
 pnpm serve          # serve the build
+pnpm app build android   # after a build: the site as an Android app (or `linux`), see "The build as a native app" in TEMPLATE-TREE.md
 ```
 
 From `web/`: `pnpm check`, `pnpm test`, `pnpm format:check`, and `pnpm test:e2e` (builds, then drives the built site with Playwright).
